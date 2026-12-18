@@ -23,7 +23,8 @@ or add it to `Packages/manifest.json`:
 "com.t3chno8uddha.gaze-surface": "https://github.com/t3chno8uddha/unity-gaze-surface.git"
 ```
 
-Needs the Input System package (`com.unity.inputsystem`).
+Needs the Input System package (`com.unity.inputsystem`), with Player Settings → Active Input Handling set to
+*Input System Package* or *Both*, and uGUI (`com.unity.ugui`).
 
 ## Set up
 
@@ -36,7 +37,12 @@ Needs the Input System package (`com.unity.inputsystem`).
    - `onCleared()`: hide it again (after `Clear()`, e.g. from a "move it" button).
    - `onHint(string)`: show the text to the user (null means show nothing).
 
-For a gaze reticle, read `PlaceProgress` (0..1 while the user holds still).
+**Without code:** add a **Place Target** next to the placer and drop your object into Target. It's hidden until
+placed, then put on the spot (its pivot on the surface; use Lift if the pivot is in its middle) and grown in.
+
+**Reticle:** a **Gaze Reticle** shows a dot in the middle of the view, a ring that fills while the user holds
+still, and the placer's hints in a Text. `GazeReticle.Create(placer, sprite, font)` builds one; or read
+`PlaceProgress` (0..1) for your own.
 
 ## How it works
 

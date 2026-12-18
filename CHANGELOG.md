@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.0]
+
+- PlaceTarget: puts an object on the placed spot (grows it in), hides it when cleared. No code needed.
+- GazeReticle: head-locked dot with a ring that fills while holding still, plus an optional hint line;
+  GazeReticle.Create() builds one.
+
 ## [1.0.0]
 
 - GazeSurfacePlacer: look at a spot on an imaginary surface below the eyes and hold still to place there

@@ -2,7 +2,8 @@
     "name": "GazeSurface",
     "rootNamespace": "GazeSurface",
     "references": [
-        "Unity.InputSystem"
+        "Unity.InputSystem",
+        "UnityEngine.UI"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

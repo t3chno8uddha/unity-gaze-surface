@@ -1,7 +1,7 @@
 {
   "name": "com.t3chno8uddha.gaze-surface",
   "displayName": "Gaze Surface Placement",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "unity": "2022.3",
   "description": "Place content on a table or counter using only head rotation (gyro / IMU): no camera, no plane detection, no touch. Look at a spot on an imaginary surface below the eyes and hold still; a ring fills and the content is placed there, facing you. Includes 3DoF head tracking from Android's rotation sensor (waits for it to settle, corrects for the real screen rotation on landscape-first devices such as AR glasses), a hook for an SDK-supplied head pose, and mouse look in the Editor.",
   "keywords": [
@@ -16,7 +16,8 @@
     "android"
   ],
   "dependencies": {
-    "com.unity.inputsystem": "1.7.0"
+    "com.unity.inputsystem": "1.7.0",
+    "com.unity.ugui": "1.0.0"
   },
   "author": {
     "name": "t3chno8uddha",
